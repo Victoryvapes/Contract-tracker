@@ -1,0 +1,32 @@
+{
+  "name": "eth-contract-tracker",
+  "version": "1.0.0",
+  "description": "Discord bot that tracks Ethereum smart contract changes (ABI and bytecode) using Etherscan API and Ethereum RPC",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy-commands": "node src/deploy-commands.js",
+    "lint": "eslint src/",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [
+    "discord",
+    "ethereum",
+    "smart-contracts",
+    "etherscan",
+    "monitoring"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.26.3",
+    "dotenv": "^17.4.2",
+    "ethers": "^6.16.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
